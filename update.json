@@ -1,0 +1,6 @@
+{
+  "version": "1.82.0-beta.213",
+  "date": "2026-12-23",
+  "page": "https://github.com/Logik92/logik-analyser-updates/releases/tag/v1.82.0-beta.213",
+  "notes": "Public Beta 1.\nFaster onboard-video sync; a video that runs through a stop is matched to every session it covers.\nNew RPM Distribution panel: time at each RPM band, on power or all running, with the rev limiter as its own bar.\nUnits: km/h or mph, °C or °F, bar or psi (Settings › Units).\nDemo session and Getting Started window; View › Reset Layout.\nThis beta stops working after 31 March 2027."
+}
